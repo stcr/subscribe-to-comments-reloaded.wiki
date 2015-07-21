@@ -1,0 +1,1 @@
+Our Knowledge Page(KB) page includes information to walk you through the plugin settings and stuff.
