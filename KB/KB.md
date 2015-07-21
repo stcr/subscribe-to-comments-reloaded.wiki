@@ -1,6 +1,6 @@
 Our Knowledge Page(KB) page includes information to walk you through the plugin settings and stuff.
 
-* <a href ="#Install-New-Release">Installing a new StCR release.</a>
+1. <a href ="#Install-New-Release">Installing a new StCR release.</a>
 
 <a name='Install-New-Release'>
 ## Installing a new StCR release.
