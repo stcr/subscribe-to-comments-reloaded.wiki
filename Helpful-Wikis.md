@@ -1,5 +1,7 @@
+1. <a href ="#Query-phpMyadmin">Executing a Query on phpMyAdmin</a>
 
 
+<a name='Query-phpMyadmin'>
 ## Executing a Query on phpMyAdmin
 
 On this quick Wiki the screenshots are taken from a phpMyAdmin 3.3.9 interface.
