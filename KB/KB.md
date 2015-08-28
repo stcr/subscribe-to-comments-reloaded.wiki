@@ -1,6 +1,7 @@
 Our Knowledge Page(KB) page includes information to walk you through the plugin settings and stuff.
 
 1. <a href ="#Install-New-Release">Installing a new StCR release.</a>
+2. <a href ="#Real-Page">Create a Real Management Page.</a>
 
 <a name='Install-New-Release'>
 ## Installing a new StCR release.
@@ -28,3 +29,43 @@ On this KB section I will explain you how to download a new software releases an
 By this point you should have the new version of StCR and you are ready to start testing. Please feedback any issue that you find.
 ### NOTE
 You can be notify of any Pre Release version by subscribing on this link: http://eepurl.com/biCk1b
+
+<a name='Real-Page"'>
+## Create a Real Management Page.
+
+Depending on what other plugins you are using, you may need to manually create a real page in Wordpress, that the StCR plugin will use as its public "management" page. In order to create the page, follow these steps:
+
+* Make a copy of your template's index.php (or page.php, if you have one) see number 1, and renamed it like subscribe.php, see number 2
+
+![Creating Template](http://datasoftengineering.com/wp-content/uploads/2015/08/003.png)
+* Open it with notepad and add the following code at the very beginning (4):
+```php
+<?php 
+/* Template Name: Subscribe To Comments */
+if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reloaded->subscribe_reloaded_manage(); } 
+?>
+```
+
+![Adding StCR code](http://datasoftengineering.com/wp-content/uploads/2015/08/004.png)
+* Set the corresponding option under `Settings > Subscribe to Comments > Management Page > Virtual Management Page` to Disabled(5).
+
+![Disable Virtual Page](http://datasoftengineering.com/wp-content/uploads/2015/08/005.png)
+* Create a new page in wordpress and choose the template you created earlier in this process from the dropdown menu (6);
+
+![Creating Page from Template](http://datasoftengineering.com/wp-content/uploads/2015/08/006.png)
+ the permalink (8) of this page should match what you have in the corresponding option, in the StCR plugin.
+
+![Permalink Structure](http://datasoftengineering.com/wp-content/uploads/2015/08/007.png)
+* Make sure that if you have the Manage URL to /?page_id=999999 Change it to your new created page ID, or if you use a different permalink to that name. On this example our Permalink structure is the Category (9) that we will name it manage-subscriptions and the page name (10)
+
+![Permalink Structure on StCR](http://datasoftengineering.com/wp-content/uploads/2015/08/007-2.png)
+
+* You can see in your page the link with the new created URL (10 & 11).
+
+![StCR link](http://datasoftengineering.com/wp-content/uploads/2015/08/007.png)
+
+* Link on the browser (12)
+
+![Manage subscription Real Page](http://datasoftengineering.com/wp-content/uploads/2015/08/009.png)
+
+If you follow this steps you should be able to add StCR to any WordPress Theme. If you find a bug on this Wiki Article we are happy to hear from you.
