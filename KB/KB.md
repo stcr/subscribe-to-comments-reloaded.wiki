@@ -30,7 +30,7 @@ By this point you should have the new version of StCR and you are ready to start
 ### NOTE
 You can be notify of any Pre Release version by subscribing on this link: http://eepurl.com/biCk1b
 
-<a name='Real-Page"'>
+<a name='Real-Page'>
 ## Create a Real Management Page.
 
 Depending on what other plugins you are using, you may need to manually create a real page in Wordpress, that the StCR plugin will use as its public "management" page. In order to create the page, follow these steps:
