@@ -62,7 +62,7 @@ if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reload
 
 * You can see in your page the link with the new created URL (10 & 11).
 
-![StCR link](http://datasoftengineering.com/wp-content/uploads/2015/08/007.png)
+![StCR link](http://datasoftengineering.com/wp-content/uploads/2015/08/008.png)
 
 * Link on the browser (12)
 
