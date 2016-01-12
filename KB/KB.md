@@ -42,11 +42,11 @@ Depending on what other plugins you are using, you may need to manually create a
 ```php
 <?php 
 /* Template Name: Subscribe To Comments */
-if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reloaded->subscribe_reloaded_manage(); } 
+if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reloaded->stcr->subscribe_reloaded_manage(); } 
 ?>
 ```
 
-![Adding StCR code](http://datasoftengineering.com/wp-content/uploads/2015/08/004.png)
+![Adding StCR code](http://datasoftengineering.com/wp-content/uploads/2016/01/template.png)
 * Set the corresponding option under `Settings > Subscribe to Comments > Management Page > Virtual Management Page` to Disabled(5).
 
 ![Disable Virtual Page](http://datasoftengineering.com/wp-content/uploads/2015/08/005.png)
