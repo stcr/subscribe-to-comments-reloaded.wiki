@@ -35,7 +35,7 @@ You can be notify of any Pre Release version by subscribing on this link: http:/
 
 Depending on what other plugins you are using, you may need to manually create a real page in Wordpress, that the StCR plugin will use as its public "management" page. In order to create the page, follow these steps:
 
-* Make a copy of your template's index.php (or page.php, if you have one) see number 1, and renamed it like subscribe.php, see number 2
+* Make a copy of your template's page.php see number 1, and renamed it like subscribe.php, see number 2
 
 ![Creating Template](http://datasoftengineering.com/wp-content/uploads/2015/08/003.png)
 * Open it with notepad and add the following code at the very beginning (4):
