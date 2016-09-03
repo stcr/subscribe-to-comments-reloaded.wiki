@@ -4,6 +4,7 @@ Our Knowledge Page(KB) page includes information to walk you through the plugin 
 2. <a href ="#Update-StCR">Updating StCR.</a>
 3. <a href ="#Real-Page">Create a Real Management Page.</a>
 4. <a href ="#StCR-Link">StCR Clickable Links.</a>
+5. <a href ="#StCR-Management-Message">StCR Management Message.</a>
 
 <a name='Update-StCR'>
 ## Updating StCR.
@@ -85,3 +86,10 @@ If you follow this steps you should be able to add StCR to any WordPress Theme. 
 To help you with a more visual experience on this process I have uploaded a video, so check the link below:
 
 https://youtu.be/eFW-2NIRzBA
+
+<a name='StCR-Management-Message'>
+## StCR Management Message.
+
+To help you with a more visual experience on this process I have uploaded a video, so check the link below:
+
+https://youtu.be/4k9S77frcZk
