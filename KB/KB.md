@@ -1,7 +1,15 @@
 Our Knowledge Page(KB) page includes information to walk you through the plugin settings and stuff.
 
 1. <a href ="#Install-New-Release">Installing a new StCR release.</a>
-2. <a href ="#Real-Page">Create a Real Management Page.</a>
+2. <a href ="#Update-StCR">Updating StCR.</a>
+3. <a href ="#Real-Page">Create a Real Management Page.</a>
+
+<a name='Update-StCR'>
+## Updating StCR.
+
+To help you with a more visual experience on this process I have uploaded a video, so check the link below:
+
+https://youtu.be/Lb6cVx2bBU8
 
 <a name='Install-New-Release'>
 ## Installing a new StCR release.
