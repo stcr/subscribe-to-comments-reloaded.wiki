@@ -3,6 +3,7 @@ Our Knowledge Page(KB) page includes information to walk you through the plugin 
 1. <a href ="#Install-New-Release">Installing a new StCR release.</a>
 2. <a href ="#Update-StCR">Updating StCR.</a>
 3. <a href ="#Real-Page">Create a Real Management Page.</a>
+4. <a href ="#StCR-Link">StCR Clickable Links.</a>
 
 <a name='Update-StCR'>
 ## Updating StCR.
@@ -77,3 +78,10 @@ if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reload
 ![Manage subscription Real Page](http://datasoftengineering.com/wp-content/uploads/2015/08/009.png)
 
 If you follow this steps you should be able to add StCR to any WordPress Theme. If you find a bug on this Wiki Article we are happy to hear from you.
+
+<a name='StCR-Link'>
+## StCR Clickable Links.
+
+To help you with a more visual experience on this process I have uploaded a video, so check the link below:
+
+https://youtu.be/eFW-2NIRzBA
