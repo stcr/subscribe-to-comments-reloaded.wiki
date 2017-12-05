@@ -47,7 +47,7 @@ Depending on what other plugins you are using, you may need to manually create a
 
 * Make a copy of your template's page.php see number 1, and renamed it like subscribe.php, see number 2
 
-![Creating Template](http://datasoftengineering.com/wp-content/uploads/2015/08/003.png)
+![Creating Template](http://behstant.com/blog/wp-content/uploads/2017/12/SUBSCRIBE_COPY.png)
 * Open it with notepad and add the following code at the very beginning (4):
 ```php
 <?php 
