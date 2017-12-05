@@ -6,13 +6,6 @@ Our Knowledge Page(KB) page includes information to walk you through the plugin 
 4. <a href ="#StCR-Link">StCR Clickable Links.</a>
 5. <a href ="#StCR-Management-Message">StCR Management Message.</a>
 
-<a name='Update-StCR'>
-# Updating StCR.
-
-To help you with a more visual experience on this process I have uploaded a video, so check the link below:
-
-https://youtu.be/Lb6cVx2bBU8
-
 <a name='Install-New-Release'>
 ## Installing a new StCR release.
 
@@ -39,6 +32,13 @@ On this KB section I will explain you how to download a new software releases an
 By this point you should have the new version of StCR and you are ready to start testing. Please feedback any issue that you find.
 ### NOTE
 You can be notify of any Pre Release version by subscribing on this link: http://eepurl.com/biCk1b
+
+<a name='Update-StCR'>
+## Updating StCR.
+
+To help you with a more visual experience on this process I have uploaded a video, so check the link below:
+
+https://youtu.be/Lb6cVx2bBU8
 
 <a name='Real-Page'>
 ## Create a Real Management Page.
