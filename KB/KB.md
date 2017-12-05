@@ -7,7 +7,7 @@ Our Knowledge Page(KB) page includes information to walk you through the plugin 
 5. <a href ="#StCR-Management-Message">StCR Management Message.</a>
 
 <a name='Update-StCR'>
-## Updating StCR.
+# Updating StCR.
 
 To help you with a more visual experience on this process I have uploaded a video, so check the link below:
 
