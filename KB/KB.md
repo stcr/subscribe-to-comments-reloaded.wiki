@@ -7,7 +7,8 @@ Our Knowledge Page(KB) page includes information to walk you through the plugin 
 5. <a href ="#StCR-Management-Message">StCR Management Message.</a>
 
 <a name='Install-New-Release'>
-### Installing a new StCR release.
+
+## Installing a new StCR release.
 
 Many times you report an issue and I take care of them, but then you have to wait until the release of the update is available on WordPress to test those changes.
 
@@ -30,18 +31,18 @@ On this KB section I will explain you how to download a new software releases an
 ![Activate Plugin](http://behstant.com/blog/wp-content/uploads/2015/07/activate_plugin.png)
 
 By this point you should have the new version of StCR and you are ready to start testing. Please feedback any issue that you find.
-#### NOTE
+### NOTE
 You can be notify of any Pre Release version by subscribing on this link: http://eepurl.com/biCk1b
 
 <a name='Update-StCR'>
-### Updating StCR.
+## Updating StCR.
 
 To help you with a more visual experience on this process I have uploaded a video, so check the link below:
 
 https://youtu.be/Lb6cVx2bBU8
 
 <a name='Real-Page'>
-### Create a Real Management Page.
+## Create a Real Management Page.
 
 Depending on what other plugins you are using, you may need to manually create a real page in Wordpress, that the StCR plugin will use as its public "management" page. In order to create the page, follow these steps:
 
@@ -81,7 +82,7 @@ if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reload
 If you follow this steps you should be able to add StCR to any WordPress Theme. If you find a bug on this Wiki Article we are happy to hear from you.
 
 <a name='StCR-Link'>
-### StCR Clickable Links.
+## StCR Clickable Links.
 
 To help you with a more visual experience on this process I have uploaded a video, so check the link below:
 
