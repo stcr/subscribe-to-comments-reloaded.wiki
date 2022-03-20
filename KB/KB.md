@@ -46,34 +46,14 @@ https://youtu.be/Lb6cVx2bBU8
 
 ## Create a Real Management Page.
 
-Depending on what other plugins you are using, you may need to manually create a real page in Wordpress, that the StCR plugin will use as its public "management" page. In order to create the page, follow these steps:
+Depending on your theme or on what other plugins you are using, you may get a "404" (page missing) error message when trying to manage subscriptions to a post. To work around this, you'll need to create an actual page with the expected permalink path. Follow these steps:
 
-* Make a copy of your template's page.php see number 1, and renamed it like subscribe.php, see number 2
-
-![Creating Template](http://behstant.com/blog/wp-content/uploads/2017/12/SUBSCRIBE_COPY.png)
-* Open it with notepad and add the following code at the very beginning (4):
-```php
-<?php 
-/* Template Name: Subscribe To Comments */
-if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reloaded->stcr->subscribe_reloaded_manage(); } 
-?>
-```
-
-![Adding StCR code](http://datasoftengineering.com/wp-content/uploads/2016/01/template.png)
-* Set the corresponding option under `Settings > Subscribe to Comments > Management Page > Virtual Management Page` to Disabled(5).
-
+* Go to WP Admin > StCR > Management Page.
+* Set “Virtual management page” to “No” and save changes. Note the value in the Management URL field, which by default is "/comment-subscriptions/".
 ![Disable Virtual Page](http://datasoftengineering.com/wp-content/uploads/2015/08/005.png)
-* Create a new page in wordpress and choose the template you created earlier in this process from the dropdown menu (6);
-
-![Creating Page from Template](http://datasoftengineering.com/wp-content/uploads/2015/08/006.png)
- the permalink (8) of this page should match what you have in the corresponding option, in the StCR plugin.
-
-![Permalink Structure](http://datasoftengineering.com/wp-content/uploads/2015/08/007.png)
-* Make sure that if you have the Manage URL to /?page_id=999999 Change it to your new created page ID, or if you use a different permalink to that name. On this example our Permalink structure is the Category (9) that we will name it manage-subscriptions and the page name (10)
-
-![Permalink Structure on StCR](http://datasoftengineering.com/wp-content/uploads/2015/08/007-2.png)
-
-* You can see in your page the link with the new created URL (10 & 11).
+* Go to WP admin > Pages > Add New and create a page called “Comment subscriptions”, the permalink should be comment-subscriptions (or whatever you have specified in the StCR settings).
+* As the content of that page just add the shortcode [stcr_management_page]
+* You can see the page URL and test the new management page by trying to subscribe to a post (10 & 11).
 
 ![StCR link](http://datasoftengineering.com/wp-content/uploads/2015/08/008.png)
 
@@ -81,7 +61,9 @@ if (isset($wp_subscribe_reloaded)){ global $posts; $posts = $wp_subscribe_reload
 
 ![Manage subscription Real Page](http://datasoftengineering.com/wp-content/uploads/2015/08/009.png)
 
-If you follow this steps you should be able to add StCR to any WordPress Theme. If you find a bug on this Wiki Article we are happy to hear from you.
+If you follow these steps you should be able to add StCR to any WordPress Theme. If this didn't work for you, please check the permalink structure in your WordPress dashboard's Settings - Permalinks page. You may need to edit the Management URL in the StCR settings page to correspond to the syntax used by your website.
+
+If you find a bug on this Wiki Article we are happy to hear from you.
 
 <a name='StCR-Link'>
 
